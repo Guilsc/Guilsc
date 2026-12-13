@@ -22,10 +22,6 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=guilsc&theme=github-dark&mode=dark" alt="Guilherme Costa’s contributions in the last year" />
-</p>
-
-<p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=guilsc&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
 
@@ -52,5 +48,9 @@
 ## 🔗 Connect with Me
 
 <p align="center"><a href="https://www.linkedin.com/in/gsilvacosta" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://guilhermecosta.tech/" target="_blank"><img src="https://raw.githubusercontent.com/twitter/twemoji/v14.0.2/assets/svg/1f310.svg" alt="Personal website" title="guilhermecosta.tech" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<p align="center">
+  <img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=guilsc&theme=github-dark&mode=dark" alt="Guilherme Costa’s GitHub contribution activity" />
+</p>
 
 <p align="center"><sub>Guilherme Costa · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=guilsc">GitSkins</a> · <a href="https://github.com/twitter/twemoji/blob/v14.0.2/assets/svg/1f310.svg">Globe</a> by Twitter (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</sub></p>
